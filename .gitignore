@@ -1,0 +1,17 @@
+# Secrets — use .env.example as a template
+.env
+.env.local
+.env.*.local
+
+# Dependencies
+node_modules/
+
+# Hardhat
+cache/
+artifacts/
+
+# Logs / OS / IDE
+*.log
+.DS_Store
+.idea/
+.vscode/
