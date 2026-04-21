@@ -37,9 +37,6 @@ Optional fork-related keys (`FORK_URL`, `FORK_BLOCK_NUMBER`, `LOCAL_RPC_URL`, `S
 
 `package.json` also defines:
 
-```bash
-npm test   # runs safe-signature.js
-```
 
 ## Local fork (`test-fork.js`)
 
